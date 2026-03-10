@@ -1,0 +1,7 @@
+BASE_URL = "https://practice.qabrains.com/ecommerce"
+
+EMAIL = "test@qabrains.com"
+
+PASSWORD = "Password123"
+
+HEADLESS = False
